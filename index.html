@@ -1,0 +1,2921 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1" />
+    <meta
+      name="theme-color"
+      content="#000000" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="assets/logomark.svg" />
+    <title>Asterix | Creator-Led Brand Building and Portfolio Operations</title>
+    <meta
+      name="description"
+      content="Asterix builds and operates creator-led brands across APAC through strategy, content, technology, sales infrastructure and commercial development." />
+    <link
+      rel="canonical"
+      href="https://asterix.example/index.html" />
+
+    <meta
+      property="og:title"
+      content="Asterix | Creator-Led Brand Building and Portfolio Operations" />
+    <meta
+      property="og:description"
+      content="Asterix builds and operates creator-led brands across APAC through strategy, content, technology, sales infrastructure and commercial development." />
+    <meta
+      property="og:type"
+      content="website" />
+    <meta
+      property="og:url"
+      content="https://asterix.example/index.html" />
+    <meta
+      property="og:image"
+      content="https://asterix.example/og-image.png" />
+    <meta
+      name="twitter:card"
+      content="summary_large_image" />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"
+      rel="stylesheet" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+              mono: ['"Geist Mono"', "ui-monospace", "monospace"],
+            },
+            colors: {
+              asterix: {
+                black: "#000000",
+                ink: "#000000",
+                charcoal: "#000000",
+                panel: "#000000",
+                line: "#23252A",
+                lineSoft: "rgba(255,255,255,0.08)",
+                text: "#F7F8F8",
+                muted: "#8A8F98",
+                faint: "#62666D",
+                accent: "#FFFFFF",
+                accentSoft: "rgba(255,255,255,0.12)",
+                brand: "#FFFFFF",
+                brandLight: "#D1D5DB",
+              },
+            },
+            boxShadow: {
+              premium: "0 24px 80px rgba(0,0,0,0.4)",
+              subtle: "0 1px 0 rgba(255,255,255,0.05) inset",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+        overflow-x: clip;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+      .hairline {
+        height: 1px;
+        background: linear-gradient(
+          to right,
+          transparent,
+          rgba(255, 255, 255, 0.14),
+          transparent
+        );
+      }
+      .gborder {
+        background: linear-gradient(
+          to bottom,
+          rgba(255, 255, 255, 0.12),
+          rgba(255, 255, 255, 0.03)
+        );
+      }
+      .dotgrid {
+        background-image: radial-gradient(
+          rgba(255, 255, 255, 0.14) 1px,
+          transparent 1px
+        );
+        background-size: 14px 14px;
+      }
+      .linegrid {
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        background-size: 22px 22px;
+      }
+      .fade-edge {
+        -webkit-mask-image: radial-gradient(
+          120% 90% at 50% 0%,
+          black 55%,
+          transparent
+        );
+        mask-image: radial-gradient(120% 90% at 50% 0%, black 55%, transparent);
+      }
+      .viz {
+        position: relative;
+        overflow: hidden;
+      }
+      .viz svg {
+        display: block;
+      }
+      @keyframes pulse-soft {
+        0%,
+        100% {
+          opacity: 0.35;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+      .pulse {
+        animation: pulse-soft 3s ease-in-out infinite;
+      }
+      @keyframes marquee {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      .marquee-track {
+        display: flex;
+        width: max-content;
+        animation: marquee 38s linear infinite;
+      }
+      .marquee-track:hover {
+        animation-play-state: paused;
+      }
+      h1,
+      h2 {
+        font-weight: 600;
+        letter-spacing: -0.022em;
+      }
+      .t-h3,
+      h3 {
+        font-weight: 600;
+        letter-spacing: -0.012em;
+      }
+      .eyebrow {
+        color: #8a8f98;
+      }
+      .btn-light {
+        background: #fff;
+        color: #000000;
+        font-weight: 500;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+        transition:
+          background 0.15s ease,
+          box-shadow 0.15s ease;
+      }
+      .btn-light:hover {
+        background: #e6e7ea;
+      }
+      .nav-scrolled {
+        background:#000;
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .logocloud-mask {
+        -webkit-mask-image: linear-gradient(
+          to right,
+          transparent,
+          black 12%,
+          black 88%,
+          transparent
+        );
+        mask-image: linear-gradient(
+          to right,
+          transparent,
+          black 12%,
+          black 88%,
+          transparent
+        );
+      }
+      .model-step {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        width: 100%;
+        padding: 0.9rem 1.1rem;
+        border-radius: 0.9rem;
+        border: 1px solid transparent;
+        background: none;
+        cursor: pointer;
+        text-align: left;
+        transition:
+          background 0.2s,
+          border-color 0.2s;
+      }
+      .model-step:hover {
+        background: rgba(255, 255, 255, 0.03);
+      }
+      .model-step .num {
+        font-family: "Geist Mono", ui-monospace, monospace;
+        font-size: 0.78rem;
+        color: #6b6b6b;
+        transition: color 0.2s;
+      }
+      .model-step .nm {
+        flex: 1;
+        font-size: 1.1rem;
+        letter-spacing: -0.01em;
+        color: #9ca3af;
+        transition: color 0.2s;
+      }
+      .model-step .track {
+        flex: none;
+        width: 46px;
+        height: 3px;
+        border-radius: 9999px;
+        background: rgba(255, 255, 255, 0.1);
+        overflow: hidden;
+      }
+      .model-step .fill {
+        display: block;
+        height: 100%;
+        width: 0;
+        background: linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.38),
+          rgba(255, 255, 255, 0.9)
+        );
+        border-radius: 9999px;
+      }
+      .model-step[aria-selected="true"] {
+        background: rgba(255, 255, 255, 0.05);
+        border-color: rgba(255, 255, 255, 0.22);
+      }
+      .model-step[aria-selected="true"] .num {
+        color: #f7f8f8;
+      }
+      .model-step[aria-selected="true"] .nm {
+        color: #f7f8f8;
+      }
+      .model-step[aria-selected="true"] .fill {
+        animation: fillbar 6s linear forwards;
+      }
+      #model-steps:hover .model-step[aria-selected="true"] .fill {
+        animation-play-state: paused;
+      }
+      @keyframes fillbar {
+        from {
+          width: 0;
+        }
+        to {
+          width: 100%;
+        }
+      }
+      .model-panel {
+        display: none;
+      }
+      .model-panel.is-on {
+        display: block;
+        animation: fadeup 0.45s ease;
+      }
+      @keyframes fadeup {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .model-step[aria-selected="true"] .fill {
+          animation: none;
+          width: 100%;
+        }
+        .model-panel.is-on {
+          animation: none;
+        }
+      }
+      body{background:#000 !important}
+      ::selection {
+        background: rgba(255, 255, 255, 0.22);
+        color: #fff;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid rgba(255, 255, 255, 0.7);
+        outline-offset: 3px;
+        border-radius: 8px;
+      }
+      </style>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Asterix",
+        "url": "https://asterix.example/",
+        "description": "Asterix builds and operates a portfolio of creator-led brands across APAC through strategy, content, technology, sales infrastructure and commercial development.",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "ZFC Management FZCO"
+        },
+        "areaServed": "APAC",
+        "sameAs": ["https://www.tiktok.com/", "https://t.me/"]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Asterix?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Asterix is a marketing management, brand-building and portfolio operating company that develops creator-led businesses across APAC."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Asterix a marketing agency?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not in the traditional sense. Asterix builds alongside its portfolio brands and remains involved across strategy, content, operations, technology, sales and commercial development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Asterix an IB management company?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Asterix centrally manages the brokerage and Master IB infrastructure supporting selected trading-related portfolio brands. However, our role extends beyond IB management into brand development, content, sales, technology, digital assets and long-term portfolio operations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is an Asterix Portfolio Brand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An Asterix Portfolio Brand is a creator-led business developed and operated through Asterix's integrated brand-building and operating system."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Asterix own its portfolio brands?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Asterix holds contractual economic interests and owns or controls core operating assets across its portfolio. The exact structure may differ between brands and agreements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does Asterix provide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our involvement may include brand positioning, content production, audience development, digital assets, CRM systems, sales operations, AI automation, brokerage infrastructure, reporting and commercial relationships."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does Asterix provide to brokers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Asterix provides brokers with centralised access to multiple creator-led trading brands through a coordinated portfolio, sales, CRM, operational and Master IB infrastructure."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Asterix work with external clients?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our primary focus is building and operating brands within the Asterix Portfolio. Selected strategic engagements may be considered when they align with our long-term direction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does Asterix operate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Asterix develops brands and commercial opportunities across APAC, supported by strategic direction from Dubai and operational capabilities in Malaysia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Asterix's relationship with Versus Trade?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Versus Trade is the preferred brokerage platform supporting selected brands within the Asterix Portfolio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I work with Asterix?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Creators can submit their profile for portfolio consideration. Brokers, technology companies and other commercial organisations can contact our team through the partnership enquiry form."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body
+    class="bg-black font-sans text-asterix-text antialiased selection:bg-white/30">
+    <!-- TOP BAR + NAV -->
+    <div class="fixed inset-x-0 top-0 z-50">
+      <header
+        id="nav"
+        class="transition-colors duration-200">
+        <div
+          class="mx-auto flex h-16 w-full max-w-[1180px] items-center justify-between px-5 md:px-8">
+          <div class="flex items-center gap-7">
+            <a
+              href="index.html"
+              class="flex shrink-0 items-center"
+              aria-label="Asterix home"
+              ><img
+                src="assets/logomark.svg"
+                alt="Asterix"
+                class="h-7 w-auto"
+            /></a>
+            <nav
+              class="hidden items-center gap-0.5 md:flex"
+              aria-label="Primary">
+              <a
+                href="index.html"
+                class="rounded-md px-3 py-1.5 text-[13px] text-asterix-text"
+                >Home</a
+              >
+              <a
+                href="how-we-build.html"
+                class="rounded-md px-3 py-1.5 text-[13px] text-asterix-muted transition hover:text-asterix-text"
+                >How We Build</a
+              >
+              <a
+                href="broker-partnerships.html"
+                class="rounded-md px-3 py-1.5 text-[13px] text-asterix-muted transition hover:text-asterix-text"
+                >Broker Partnerships</a
+              >
+              <a
+                href="about.html"
+                class="rounded-md px-3 py-1.5 text-[13px] text-asterix-muted transition hover:text-asterix-text"
+                >About</a
+              >
+            </nav>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <a
+              href="contact.html"
+              class="hidden px-3 py-1.5 text-[13px] text-asterix-muted transition hover:text-asterix-text sm:inline-block"
+              >Contact</a
+            >
+            <a
+              href="contact.html"
+              class="btn-light inline-flex items-center rounded-full px-3.5 py-1.5 text-[13px] font-medium"
+              >Build With Asterix</a
+            >
+            <button
+              id="menu-btn"
+              class="inline-flex h-9 w-9 items-center justify-center rounded-md border border-white/10 text-asterix-text md:hidden"
+              aria-label="Open menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true">
+                <path d="M3 6h18M3 12h18M3 18h18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div
+          id="mobile-menu"
+          class="hidden px-4 pb-3 md:hidden">
+          <nav
+            class="flex flex-col gap-1 rounded-2xl border border-white/10 bg-black/95 p-3 shadow-premium backdrop-blur-xl"
+            aria-label="Mobile">
+            <a
+              href="index.html"
+              class="rounded-lg bg-black px-3 py-2 text-sm text-asterix-text"
+              >Home</a
+            >
+            <a
+              href="how-we-build.html"
+              class="rounded-lg px-3 py-2 text-sm text-asterix-muted"
+              >How We Build</a
+            >
+            <a
+              href="broker-partnerships.html"
+              class="rounded-lg px-3 py-2 text-sm text-asterix-muted"
+              >Broker Partnerships</a
+            >
+            <a
+              href="about.html"
+              class="rounded-lg px-3 py-2 text-sm text-asterix-muted"
+              >About</a
+            >
+            <a
+              href="contact.html"
+              class="rounded-lg px-3 py-2 text-sm text-asterix-muted"
+              >Contact</a
+            >
+            <a
+              href="contact.html"
+              class="btn-light mt-2 inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-medium"
+              >Build With Asterix</a
+            >
+          </nav>
+        </div>
+      </header>
+    </div>
+
+    <main>
+      <!-- HERO -->
+      <section class="relative overflow-hidden pt-36 pb-16 md:pt-44 md:pb-24">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <div class="grid items-center gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:gap-14">
+            <div class="max-w-xl">
+              <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-black px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-asterix-muted"><img src="assets/logomark.svg" alt="" class="h-3 w-auto" />Marketing Management &middot; Brand Building &middot; Portfolio Operations</span>
+              <h1 class="mt-6 text-[2.3rem] leading-[1.05] tracking-[-0.035em] md:text-5xl lg:text-[3.3rem]">Building the Next Generation of Creator-Led Brands.</h1>
+              <p class="mt-6 max-w-md text-sm leading-7 text-asterix-muted md:text-base">Asterix develops, operates and scales a portfolio of creator-led brands across APAC through strategy, content, technology, sales systems and commercial relationships.</p>
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a href="contact.html" class="inline-flex min-h-11 items-center btn-light rounded-full px-5 text-sm font-medium transition">Build With Asterix &rarr;</a>
+                <a href="how-we-build.html" class="inline-flex min-h-11 items-center rounded-full border border-white/10 px-5 text-sm font-medium text-asterix-muted transition hover:border-white/20 hover:text-asterix-text">How We Build</a>
+              </div>
+            </div>
+
+            <!-- framed visual -->
+            <div class="relative">
+              <div aria-hidden="true" class="pointer-events-none absolute -inset-x-10 -top-10 bottom-0 -z-10 bg-black"></div>
+              <div class="gborder rounded-2xl p-px shadow-premium">
+                <div class="overflow-hidden rounded-2xl bg-black">
+                  <div class="flex items-center justify-between border-b border-white/10 px-5 py-3">
+                    <div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-white/15"></span><span class="h-2.5 w-2.5 rounded-full bg-white/15"></span><span class="h-2.5 w-2.5 rounded-full bg-white/15"></span><span class="ml-3 font-mono text-xs text-asterix-faint">asterix / portfolio system</span></div>
+                    <span class="font-mono text-[11px] uppercase tracking-[0.18em] text-asterix-faint"><span class="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-white align-middle pulse"></span>Live</span>
+                  </div>
+                  <div class="viz linegrid flex items-center justify-center p-6" style="min-height:340px">
+                    <svg viewBox="0 0 540 300" class="h-full w-full" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                      <defs><linearGradient id="homeHeroLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="rgba(255,255,255,0.5)"/><stop offset="1" stop-color="rgba(255,255,255,0.14)"/></linearGradient></defs>
+                      <g stroke="rgba(255,255,255,0.14)" fill="none">
+                        <line x1="260" y1="150" x2="116" y2="64"/>
+                        <line x1="260" y1="150" x2="116" y2="118"/>
+                        <line x1="260" y1="150" x2="116" y2="182"/>
+                        <line x1="260" y1="150" x2="116" y2="236"/>
+                        <line x1="294" y1="150" x2="424" y2="64"/>
+                        <line x1="294" y1="150" x2="424" y2="118"/>
+                        <line x1="294" y1="150" x2="424" y2="182"/>
+                        <line x1="294" y1="150" x2="424" y2="236"/>
+                      </g>
+                      <circle cx="276" cy="150" r="52" fill="rgba(255,255,255,0.08)"/>
+                      <circle cx="276" cy="150" r="36" fill="#000000" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>
+                      <image href="assets/logomark.svg" x="262" y="132" width="28" height="36" />
+                      <g font-family="Geist Mono,monospace" font-size="10" fill="rgba(255,255,255,0.75)">
+                        <g><rect x="30" y="47" width="150" height="34" rx="7" fill="#000000" stroke="rgba(255,255,255,0.28)"/><text x="46" y="68">Portfolio Brands</text></g>
+                        <g><rect x="30" y="101" width="150" height="34" rx="7" fill="#000000" stroke="rgba(255,255,255,0.28)"/><text x="46" y="122">Content Systems</text></g>
+                        <g><rect x="30" y="165" width="150" height="34" rx="7" fill="#000000" stroke="rgba(255,255,255,0.28)"/><text x="46" y="186">Sales Infrastructure</text></g>
+                        <g><rect x="30" y="219" width="150" height="34" rx="7" fill="#000000" stroke="rgba(255,255,255,0.14)"/><text x="46" y="240" fill="rgba(255,255,255,0.5)">Commercial Growth</text></g>
+                        <g><rect x="360" y="47" width="150" height="34" rx="7" fill="#000000" stroke="rgba(255,255,255,0.28)"/><text x="376" y="68">Full Swing Formula</text></g>
+                        <g><rect x="360" y="101" width="150" height="34" rx="7" fill="#000000" stroke="rgba(255,255,255,0.28)"/><text x="376" y="122">Golden Boy FX</text></g>
+                        <g><rect x="360" y="165" width="150" height="34" rx="7" fill="#000000" stroke="rgba(255,255,255,0.28)"/><text x="376" y="186">ShroFX</text></g>
+                        <g><rect x="360" y="219" width="150" height="34" rx="7" fill="#000000" stroke="rgba(255,255,255,0.14)"/><text x="376" y="240" fill="rgba(255,255,255,0.5)">+ portfolio brands</text></g>
+                      </g>
+                    </svg>
+                  </div>
+                  <div class="flex items-center justify-between border-t border-white/10 px-5 py-3"><p class="font-mono text-[11px] uppercase tracking-[0.2em] text-asterix-faint">Strategy &middot; Content &middot; Systems</p><p class="font-mono text-[10px] uppercase tracking-[0.14em] text-asterix-faint">APAC</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LOGO CLOUD -->
+      <section class="border-y border-white/5 py-10 md:py-12">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <p
+            class="text-center font-mono text-[11px] uppercase tracking-[0.2em] text-asterix-faint">
+            A portfolio of creator-led brands
+          </p>
+          <div class="logocloud-mask mt-7 overflow-hidden">
+            <div
+              class="marquee-track items-center gap-x-12 whitespace-nowrap text-asterix-muted">
+              <span class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Full Swing Formula</span
+              >
+              <span class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Golden Boy FX</span
+              >
+              <span class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >ShroFX</span
+              >
+              <span class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Golden Bimm</span
+              >
+              <span class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Han Mafia XAU</span
+              >
+              <span class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Mike Livetrade</span
+              >
+              <span class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >GoldLazo</span
+              >
+              <span class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Zero Float Club</span
+              >
+              <span
+                aria-hidden="true"
+                class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Full Swing Formula</span
+              >
+              <span
+                aria-hidden="true"
+                class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Golden Boy FX</span
+              >
+              <span
+                aria-hidden="true"
+                class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >ShroFX</span
+              >
+              <span
+                aria-hidden="true"
+                class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Golden Bimm</span
+              >
+              <span
+                aria-hidden="true"
+                class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Han Mafia XAU</span
+              >
+              <span
+                aria-hidden="true"
+                class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Mike Livetrade</span
+              >
+              <span
+                aria-hidden="true"
+                class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >GoldLazo</span
+              >
+              <span
+                aria-hidden="true"
+                class="shrink-0 px-2 text-lg font-medium tracking-tight"
+                >Zero Float Club</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INFO BENTO -->
+      <section class="border-t border-white/5 py-20 md:py-28">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <div class="grid gap-5 lg:grid-cols-6">
+            <!-- A: hub & spoke (wide) -->
+            <article
+              class="group relative overflow-hidden rounded-2xl border border-white/10 bg-black shadow-subtle transition duration-200 hover:border-white/20 lg:col-span-4">
+              <div class="viz linegrid fade-edge h-56">
+                <svg
+                  viewBox="0 0 480 224"
+                  class="h-full w-full"
+                  aria-hidden="true">
+                  <!-- orbit rings -->
+                  <circle
+                    cx="240"
+                    cy="112"
+                    r="78"
+                    fill="none"
+                    stroke="rgba(255,255,255,0.10)" />
+                  <circle
+                    cx="240"
+                    cy="112"
+                    r="118"
+                    fill="none"
+                    stroke="rgba(255,255,255,0.05)" />
+                  <!-- spokes -->
+                  <g
+                    stroke="rgba(255,255,255,0.12)"
+                    fill="none">
+                    <line
+                      x1="240"
+                      y1="112"
+                      x2="318"
+                      y2="112" />
+                    <line
+                      x1="240"
+                      y1="112"
+                      x2="279"
+                      y2="179.5" />
+                    <line
+                      x1="240"
+                      y1="112"
+                      x2="201"
+                      y2="179.5" />
+                    <line
+                      x1="240"
+                      y1="112"
+                      x2="162"
+                      y2="112" />
+                    <line
+                      x1="240"
+                      y1="112"
+                      x2="201"
+                      y2="44.5" />
+                    <line
+                      x1="240"
+                      y1="112"
+                      x2="279"
+                      y2="44.5" />
+                  </g>
+                  <!-- brand nodes on ring -->
+                  <g>
+                    <circle
+                      cx="318"
+                      cy="112"
+                      r="3.5"
+                      fill="rgba(255,255,255,0.8)" />
+                    <circle
+                      cx="279"
+                      cy="179.5"
+                      r="3.5"
+                      fill="rgba(255,255,255,0.55)" />
+                    <circle
+                      cx="201"
+                      cy="179.5"
+                      r="3.5"
+                      fill="rgba(255,255,255,0.45)" />
+                    <circle
+                      cx="162"
+                      cy="112"
+                      r="3.5"
+                      fill="rgba(255,255,255,0.6)" />
+                    <circle
+                      cx="201"
+                      cy="44.5"
+                      r="3.5"
+                      fill="rgba(255,255,255,0.7)" />
+                    <circle
+                      cx="279"
+                      cy="44.5"
+                      r="3.5"
+                      fill="rgba(255,255,255,0.5)" />
+                  </g>
+                  <!-- core -->
+                  <circle
+                    cx="240"
+                    cy="112"
+                    r="40"
+                    fill="rgba(255,255,255,0.10)" />
+                  <circle
+                    cx="240"
+                    cy="112"
+                    r="26"
+                    fill="#000000"
+                    stroke="rgba(255,255,255,0.55)"
+                    stroke-width="1.5" />
+                  <image
+                    href="assets/logomark.svg"
+                    x="227"
+                    y="95"
+                    width="26"
+                    height="34" />
+                </svg>
+              </div>
+              <div class="border-t border-white/10 p-6">
+                <p class="text-lg font-semibold">Portfolio Brands</p>
+                <p class="mt-2 text-sm text-asterix-muted">
+                  One operating core. A network of creator-led businesses, built
+                  and run on shared infrastructure.
+                </p>
+              </div>
+            </article>
+
+            <!-- B: APAC dotted region -->
+            <article
+              class="group relative overflow-hidden rounded-2xl border border-white/10 bg-black shadow-subtle transition duration-200 hover:border-white/20 lg:col-span-2">
+              <div
+                class="viz dotgrid fade-edge flex h-56 flex-col items-center justify-center gap-4">
+                <span
+                  class="font-mono text-5xl tracking-tight text-asterix-text"
+                  >APAC</span
+                >
+                <div class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-white/70"></span>
+                  <span class="h-1.5 w-1.5 rounded-full bg-white/45"></span>
+                  <span class="h-1.5 w-1.5 rounded-full bg-white/70"></span>
+                  <span class="h-1.5 w-1.5 rounded-full bg-white/45"></span>
+                  <span class="h-1.5 w-1.5 rounded-full bg-white/70"></span>
+                  <span class="h-1.5 w-1.5 rounded-full bg-white/45"></span>
+                </div>
+                <span
+                  class="font-mono text-[11px] uppercase tracking-[0.2em] text-asterix-faint"
+                  >Regional Focus</span
+                >
+              </div>
+              <div class="border-t border-white/10 p-6">
+                <p class="text-lg font-semibold">Regional Focus</p>
+                <p class="mt-2 text-sm text-asterix-muted">
+                  A regional market focus across creator-led communities,
+                  content channels and commercial opportunities.
+                </p>
+              </div>
+            </article>
+
+            <!-- C: end-to-end pipeline -->
+            <article
+              class="group relative overflow-hidden rounded-2xl border border-white/10 bg-black shadow-subtle transition duration-200 hover:border-white/20 lg:col-span-2">
+              <div
+                class="viz fade-edge flex h-44 items-center justify-center px-6">
+                <svg
+                  viewBox="0 0 260 96"
+                  class="w-full"
+                  aria-hidden="true">
+                  <defs>
+                    <linearGradient
+                      id="eeLine"
+                      x1="0"
+                      y1="0"
+                      x2="1"
+                      y2="0">
+                      <stop
+                        offset="0"
+                        stop-color="rgba(255,255,255,0.12)" />
+                      <stop
+                        offset="1"
+                        stop-color="rgba(255,255,255,0.9)" />
+                    </linearGradient>
+                  </defs>
+                  <line
+                    x1="22"
+                    y1="40"
+                    x2="232"
+                    y2="40"
+                    stroke="url(#eeLine)"
+                    stroke-width="1.5" />
+                  <polygon
+                    points="238,40 229,35 229,45"
+                    fill="#fff" />
+                  <g
+                    font-family="Geist Mono,monospace"
+                    font-size="10"
+                    fill="rgba(255,255,255,0.6)"
+                    text-anchor="middle">
+                    <circle
+                      cx="22"
+                      cy="40"
+                      r="5"
+                      fill="#0A0A0A"
+                      stroke="rgba(255,255,255,0.3)"
+                      stroke-width="1.2" />
+                    <text
+                      x="22"
+                      y="66">
+                      strategy
+                    </text>
+                    <circle
+                      cx="92"
+                      cy="40"
+                      r="5"
+                      fill="rgba(255,255,255,0.45)" />
+                    <text
+                      x="92"
+                      y="66">
+                      content
+                    </text>
+                    <circle
+                      cx="162"
+                      cy="40"
+                      r="5"
+                      fill="rgba(255,255,255,0.7)" />
+                    <text
+                      x="162"
+                      y="66">
+                      sales
+                    </text>
+                    <circle
+                      cx="232"
+                      cy="40"
+                      r="6"
+                      fill="#fff" />
+                    <text
+                      x="232"
+                      y="66"
+                      fill="#fff">
+                      scale
+                    </text>
+                  </g>
+                </svg>
+              </div>
+              <div class="border-t border-white/10 p-6">
+                <p class="text-lg font-semibold">End to End</p>
+                <p class="mt-2 text-sm text-asterix-muted">
+                  From positioning and content to sales systems, brokerage
+                  infrastructure and portfolio operations.
+                </p>
+              </div>
+            </article>
+
+            <!-- D: centralised stack (wide) -->
+            <article
+              class="group relative overflow-hidden rounded-2xl border border-white/10 bg-black shadow-subtle transition duration-200 hover:border-white/20 lg:col-span-4">
+              <div
+                class="viz fade-edge flex h-44 items-center justify-center px-6">
+                <svg
+                  viewBox="0 0 480 110"
+                  class="w-full"
+                  aria-hidden="true">
+                  <!-- converging lines -->
+                  <g
+                    stroke="rgba(255,255,255,0.14)"
+                    fill="none">
+                    <line
+                      x1="120"
+                      y1="40"
+                      x2="240"
+                      y2="74" />
+                    <line
+                      x1="200"
+                      y1="40"
+                      x2="240"
+                      y2="74" />
+                    <line
+                      x1="280"
+                      y1="40"
+                      x2="240"
+                      y2="74" />
+                    <line
+                      x1="360"
+                      y1="40"
+                      x2="240"
+                      y2="74" />
+                  </g>
+                  <!-- module nodes -->
+                  <g
+                    font-family="Geist Mono,monospace"
+                    font-size="9"
+                    fill="rgba(255,255,255,0.55)"
+                    text-anchor="middle">
+                    <rect
+                      x="106"
+                      y="18"
+                      width="28"
+                      height="20"
+                      rx="5"
+                      fill="#0A0A0A"
+                      stroke="rgba(255,255,255,0.22)" />
+                    <text
+                      x="120"
+                      y="12">
+                      CRM
+                    </text>
+                    <rect
+                      x="186"
+                      y="18"
+                      width="28"
+                      height="20"
+                      rx="5"
+                      fill="#0A0A0A"
+                      stroke="rgba(255,255,255,0.22)" />
+                    <text
+                      x="200"
+                      y="12">
+                      Sales
+                    </text>
+                    <rect
+                      x="266"
+                      y="18"
+                      width="28"
+                      height="20"
+                      rx="5"
+                      fill="#0A0A0A"
+                      stroke="rgba(255,255,255,0.22)" />
+                    <text
+                      x="280"
+                      y="12">
+                      Report
+                    </text>
+                    <rect
+                      x="346"
+                      y="18"
+                      width="28"
+                      height="20"
+                      rx="5"
+                      fill="#0A0A0A"
+                      stroke="rgba(255,255,255,0.22)" />
+                    <text
+                      x="360"
+                      y="12">
+                      IB
+                    </text>
+                  </g>
+                  <!-- commercial layer -->
+                  <rect
+                    x="130"
+                    y="74"
+                    width="220"
+                    height="20"
+                    rx="10"
+                    fill="rgba(255,255,255,0.14)"
+                    stroke="rgba(255,255,255,0.3)" />
+                  <text
+                    x="240"
+                    y="88"
+                    text-anchor="middle"
+                    font-family="Geist Mono,monospace"
+                    font-size="9"
+                    fill="#fff"
+                    letter-spacing="2">
+                    COMMERCIAL LAYER
+                  </text>
+                </svg>
+              </div>
+              <div class="border-t border-white/10 p-6">
+                <p class="text-lg font-semibold">Centralised</p>
+                <p class="mt-2 text-sm text-asterix-muted">
+                  A coordinated operating structure for brand-building, audience
+                  growth and commercial management.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PORTFOLIO TEASER -->
+      <section
+        id="portfolio"
+        class="scroll-mt-24 py-20 md:py-28">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <p class="eyebrow font-mono text-xs uppercase tracking-[0.2em]">
+            Portfolio Brands
+          </p>
+          <div class="mt-5 grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
+            <h2 class="text-3xl tracking-[-0.04em] leading-[1] md:text-5xl">
+              The Asterix Portfolio
+            </h2>
+            <p
+              class="max-w-xl text-sm leading-7 text-asterix-muted md:text-base">
+              Asterix builds and operates a growing portfolio of creator-led
+              brands across APAC, supported by shared strategy, content,
+              technology, sales infrastructure and commercial direction.
+            </p>
+          </div>
+          <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <article
+              class="rounded-2xl border border-white/10 bg-black p-6 shadow-subtle transition duration-200 hover:border-white/20 hover:bg-black">
+              <p
+                class="font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                Trading Education
+              </p>
+              <h3 class="mt-3 text-xl tracking-[-0.02em]">
+                Full Swing Formula
+              </h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                A creator-led trading education brand developed through
+                structured content, audience growth and commercial
+                infrastructure.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black p-6 shadow-subtle transition duration-200 hover:border-white/20 hover:bg-black">
+              <p
+                class="font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                Trading Brand
+              </p>
+              <h3 class="mt-3 text-xl tracking-[-0.02em]">Golden Boy FX</h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                A trading-focused creator brand supported by Asterix through
+                positioning, content systems and audience development.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black p-6 shadow-subtle transition duration-200 hover:border-white/20 hover:bg-black">
+              <p
+                class="font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                Market Education
+              </p>
+              <h3 class="mt-3 text-xl tracking-[-0.02em]">ShroFX</h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                A creator-led trading brand built around market education,
+                digital community and commercial growth.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black p-6 shadow-subtle transition duration-200 hover:border-white/20 hover:bg-black">
+              <p
+                class="font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                Trading Personality
+              </p>
+              <h3 class="mt-3 text-xl tracking-[-0.02em]">Golden Bimm</h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                A trading personality brand supported through content direction,
+                brand infrastructure and portfolio operations.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black p-6 shadow-subtle transition duration-200 hover:border-white/20 hover:bg-black">
+              <p
+                class="font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                Gold Trading
+              </p>
+              <h3 class="mt-3 text-xl tracking-[-0.02em]">Han Mafia XAU</h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                A gold-focused trading brand developed with structured audience
+                systems and commercial support.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black p-6 shadow-subtle transition duration-200 hover:border-white/20 hover:bg-black">
+              <p
+                class="font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                Live Markets
+              </p>
+              <h3 class="mt-3 text-xl tracking-[-0.02em]">Mike Livetrade</h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                A creator-led trading brand built around live market content,
+                community engagement and sales infrastructure.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black p-6 shadow-subtle transition duration-200 hover:border-white/20 hover:bg-black">
+              <p
+                class="font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                Gold Market
+              </p>
+              <h3 class="mt-3 text-xl tracking-[-0.02em]">GoldLazo</h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                A gold-market creator brand supported by Asterix through content
+                systems, digital operations and commercial development.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black p-6 shadow-subtle transition duration-200 hover:border-white/20 hover:bg-black">
+              <p
+                class="font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                Ecosystem Brand
+              </p>
+              <h3 class="mt-3 text-xl tracking-[-0.02em]">Zero Float Club</h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                A trading-related brand within the wider Asterix ecosystem,
+                where appropriate.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CAPABILITIES -->
+      <section
+        id="what-we-build"
+        class="scroll-mt-24 border-t border-white/5 py-20 md:py-28">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="eyebrow font-mono text-xs uppercase tracking-[0.2em]">
+              What We Build
+            </p>
+            <h2
+              class="mt-5 text-3xl tracking-[-0.04em] leading-[1] md:text-5xl">
+              The Infrastructure Behind Creator-Led Businesses
+            </h2>
+            <p
+              class="mx-auto mt-5 max-w-xl text-sm leading-7 text-asterix-muted md:text-base">
+              Asterix does not operate as a conventional marketing agency. We
+              build the operating structure behind creator-led brands, combining
+              brand strategy, content systems, digital assets, sales workflows,
+              technology and commercial relationships into one managed portfolio
+              model.
+            </p>
+          </div>
+          <div class="mt-12 grid gap-5 sm:grid-cols-2">
+            <article
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-black shadow-subtle transition duration-200 hover:-translate-y-1 hover:border-white/20">
+              <div
+                class="viz linegrid relative flex h-44 items-center justify-center overflow-hidden">
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute inset-0 bg-black"></div>
+                <svg
+                  viewBox="0 0 280 140"
+                  class="relative h-32"
+                  fill="none"
+                  stroke-linecap="round"
+                  aria-hidden="true">
+                  <circle
+                    cx="140"
+                    cy="70"
+                    r="64"
+                    stroke="rgba(255,255,255,0.07)"
+                    stroke-width="1.4"
+                    stroke-dasharray="1 9" />
+                  <g
+                    stroke="rgba(255,255,255,0.14)"
+                    stroke-width="1.4">
+                    <circle
+                      cx="140"
+                      cy="70"
+                      r="50" />
+                    <circle
+                      cx="140"
+                      cy="70"
+                      r="32" />
+                  </g>
+                  <g
+                    stroke="rgba(255,255,255,0.45)"
+                    stroke-width="1.6">
+                    <line
+                      x1="140"
+                      y1="12"
+                      x2="140"
+                      y2="26" />
+                    <line
+                      x1="140"
+                      y1="114"
+                      x2="140"
+                      y2="128" />
+                    <line
+                      x1="82"
+                      y1="70"
+                      x2="96"
+                      y2="70" />
+                    <line
+                      x1="184"
+                      y1="70"
+                      x2="198"
+                      y2="70" />
+                  </g>
+                  <circle
+                    cx="140"
+                    cy="70"
+                    r="14"
+                    fill="#0A0A0A"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.4" />
+                  <circle
+                    cx="140"
+                    cy="70"
+                    r="4.5"
+                    fill="#fff" />
+                </svg>
+              </div>
+              <div class="border-t border-white/10 p-6">
+                <div class="flex items-baseline justify-between">
+                  <h3 class="text-xl tracking-[-0.02em]">
+                    Brand Strategy and Development
+                  </h3>
+                  <span class="font-mono text-xs text-asterix-faint">01</span>
+                </div>
+                <p class="mt-2 text-sm leading-7 text-asterix-muted">
+                  We shape the positioning, identity, messaging, audience
+                  direction and commercial foundation behind each brand.
+                </p>
+                <p
+                  class="mt-4 font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                  Positioning &middot; Identity &middot; Messaging &middot;
+                  Monetisation
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-black shadow-subtle transition duration-200 hover:-translate-y-1 hover:border-white/20">
+              <div
+                class="viz linegrid relative flex h-44 items-center justify-center overflow-hidden">
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute inset-0 bg-black"></div>
+                <svg
+                  viewBox="0 0 280 140"
+                  class="relative h-32"
+                  fill="none"
+                  stroke-linecap="round"
+                  aria-hidden="true">
+                  <circle
+                    cx="86"
+                    cy="70"
+                    r="7"
+                    fill="#fff"
+                    stroke="none" />
+                  <path
+                    d="M104 46 A30 30 0 0 1 104 94"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.6" />
+                  <path
+                    d="M118 32 A48 48 0 0 1 118 108"
+                    stroke="rgba(255,255,255,0.28)"
+                    stroke-width="1.6" />
+                  <path
+                    d="M132 20 A66 66 0 0 1 132 120"
+                    stroke="rgba(255,255,255,0.13)"
+                    stroke-width="1.6" />
+                  <g
+                    fill="rgba(255,255,255,0.55)"
+                    stroke="none">
+                    <circle
+                      cx="186"
+                      cy="46"
+                      r="3.5" />
+                    <circle
+                      cx="210"
+                      cy="70"
+                      r="3.5" />
+                    <circle
+                      cx="186"
+                      cy="94"
+                      r="3.5" />
+                    <circle
+                      cx="232"
+                      cy="56"
+                      r="3" />
+                    <circle
+                      cx="232"
+                      cy="84"
+                      r="3" />
+                  </g>
+                </svg>
+              </div>
+              <div class="border-t border-white/10 p-6">
+                <div class="flex items-baseline justify-between">
+                  <h3 class="text-xl tracking-[-0.02em]">
+                    Content and Audience Systems
+                  </h3>
+                  <span class="font-mono text-xs text-asterix-faint">02</span>
+                </div>
+                <p class="mt-2 text-sm leading-7 text-asterix-muted">
+                  We build content systems that grow visibility, strengthen
+                  recognition and develop lasting digital communities.
+                </p>
+                <p
+                  class="mt-4 font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                  Content Strategy &middot; Production &middot; Social Growth
+                  &middot; Community
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-black shadow-subtle transition duration-200 hover:-translate-y-1 hover:border-white/20">
+              <div
+                class="viz linegrid relative flex h-44 items-center justify-center overflow-hidden">
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute inset-0 bg-black"></div>
+                <svg
+                  viewBox="0 0 280 140"
+                  class="relative h-32"
+                  fill="none"
+                  stroke-linecap="round"
+                  aria-hidden="true">
+                  <g
+                    stroke="rgba(255,255,255,0.22)"
+                    stroke-width="1.4">
+                    <path d="M78 70h40" />
+                    <path d="M162 70h40" />
+                    <path d="M140 70V42" />
+                  </g>
+                  <g
+                    fill="rgba(255,255,255,0.55)"
+                    stroke="none">
+                    <circle
+                      cx="98"
+                      cy="70"
+                      r="2" />
+                    <circle
+                      cx="182"
+                      cy="70"
+                      r="2" />
+                  </g>
+                  <rect
+                    x="50"
+                    y="56"
+                    width="28"
+                    height="28"
+                    rx="7"
+                    fill="#0A0A0A"
+                    stroke="rgba(255,255,255,0.3)"
+                    stroke-width="1.4" />
+                  <rect
+                    x="126"
+                    y="20"
+                    width="28"
+                    height="22"
+                    rx="7"
+                    fill="#0A0A0A"
+                    stroke="rgba(255,255,255,0.3)"
+                    stroke-width="1.4" />
+                  <circle
+                    cx="140"
+                    cy="70"
+                    r="17"
+                    fill="#0A0A0A"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.4" />
+                  <circle
+                    cx="140"
+                    cy="70"
+                    r="4"
+                    fill="#fff" />
+                  <rect
+                    x="202"
+                    y="56"
+                    width="28"
+                    height="28"
+                    rx="7"
+                    fill="#fff" />
+                </svg>
+              </div>
+              <div class="border-t border-white/10 p-6">
+                <div class="flex items-baseline justify-between">
+                  <h3 class="text-xl tracking-[-0.02em]">
+                    Sales, CRM and Automation
+                  </h3>
+                  <span class="font-mono text-xs text-asterix-faint">03</span>
+                </div>
+                <p class="mt-2 text-sm leading-7 text-asterix-muted">
+                  We connect CRM, sales workflows, AI and automation to turn
+                  audience interest into measurable commercial performance.
+                </p>
+                <p
+                  class="mt-4 font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                  CRM &middot; Lead Management &middot; AI Agents &middot;
+                  Automation
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-black shadow-subtle transition duration-200 hover:-translate-y-1 hover:border-white/20">
+              <div
+                class="viz linegrid relative flex h-44 items-center justify-center overflow-hidden">
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute inset-0 bg-black"></div>
+                <svg
+                  viewBox="0 0 280 140"
+                  class="relative h-32"
+                  fill="none"
+                  stroke-linecap="round"
+                  aria-hidden="true">
+                  <line
+                    x1="44"
+                    y1="114"
+                    x2="244"
+                    y2="114"
+                    stroke="rgba(255,255,255,0.15)"
+                    stroke-width="1.2" />
+                  <g stroke="none">
+                    <rect
+                      x="64"
+                      y="86"
+                      width="22"
+                      height="28"
+                      rx="3"
+                      fill="rgba(255,255,255,0.2)" />
+                    <rect
+                      x="104"
+                      y="72"
+                      width="22"
+                      height="42"
+                      rx="3"
+                      fill="rgba(255,255,255,0.32)" />
+                    <rect
+                      x="144"
+                      y="54"
+                      width="22"
+                      height="60"
+                      rx="3"
+                      fill="rgba(255,255,255,0.5)" />
+                    <rect
+                      x="184"
+                      y="32"
+                      width="22"
+                      height="82"
+                      rx="3"
+                      fill="#fff" />
+                  </g>
+                  <polyline
+                    points="75,82 115,68 155,50 195,28"
+                    stroke="rgba(255,255,255,0.85)"
+                    stroke-width="1.6" />
+                  <polygon
+                    points="195,28 185,28 193,37"
+                    fill="#fff"
+                    stroke="none" />
+                </svg>
+              </div>
+              <div class="border-t border-white/10 p-6">
+                <div class="flex items-baseline justify-between">
+                  <h3 class="text-xl tracking-[-0.02em]">
+                    Commercial and Brokerage Development
+                  </h3>
+                  <span class="font-mono text-xs text-asterix-faint">04</span>
+                </div>
+                <p class="mt-2 text-sm leading-7 text-asterix-muted">
+                  We manage the brokerage relationships, Master IB
+                  infrastructure, commercial opportunities and revenue systems
+                  supporting the long-term expansion of selected portfolio
+                  brands.
+                </p>
+                <p
+                  class="mt-4 font-mono text-xs uppercase tracking-[0.18em] text-asterix-faint">
+                  Master IB &middot; Brokerage &middot; Relationships &middot;
+                  Expansion
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- THE ASTERIX MODEL -->
+      <section class="py-20 md:py-28">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <p class="eyebrow font-mono text-xs uppercase tracking-[0.2em]">
+            How We Build
+          </p>
+          <h2
+            class="mt-5 max-w-2xl text-3xl tracking-[-0.04em] leading-[1] md:text-5xl">
+            From Individual Potential to a Scalable Brand
+          </h2>
+          <p
+            class="mt-7 max-w-2xl text-sm leading-7 text-asterix-muted md:text-base">
+            Asterix combines talent, infrastructure and commercial direction
+            through one integrated development model. We build each brand from
+            positioning and content to audience growth, sales systems, brokerage
+            infrastructure and long-term expansion.
+          </p>
+          <!-- transformation caption -->
+          <div
+            class="mt-12 hidden items-center justify-between font-mono text-[11px] uppercase tracking-[0.18em] lg:flex">
+            <span class="text-asterix-faint"
+              >Input &middot; Individual Potential</span
+            >
+            <span class="flex items-center gap-2 text-asterix-text"
+              >Output &middot; Scalable Brand
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </span>
+          </div>
+
+          <div
+            class="mt-8 grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12"
+            id="model">
+            <!-- stage selector -->
+            <div
+              class="flex flex-col gap-1.5"
+              id="model-steps">
+              <button
+                type="button"
+                class="model-step"
+                data-i="0"
+                aria-selected="true">
+                <span class="num">01</span><span class="nm">Identify</span
+                ><span class="track"><span class="fill"></span></span>
+              </button>
+              <button
+                type="button"
+                class="model-step"
+                data-i="1"
+                aria-selected="false">
+                <span class="num">02</span><span class="nm">Build</span
+                ><span class="track"><span class="fill"></span></span>
+              </button>
+              <button
+                type="button"
+                class="model-step"
+                data-i="2"
+                aria-selected="false">
+                <span class="num">03</span><span class="nm">Operate</span
+                ><span class="track"><span class="fill"></span></span>
+              </button>
+              <button
+                type="button"
+                class="model-step"
+                data-i="3"
+                aria-selected="false">
+                <span class="num">04</span><span class="nm">Scale</span
+                ><span class="track"><span class="fill"></span></span>
+              </button>
+            </div>
+
+            <!-- detail -->
+            <div class="relative min-h-[320px]">
+              <div
+                class="model-panel is-on"
+                data-i="0">
+                <div
+                  class="relative h-full overflow-hidden rounded-2xl border border-white/10 bg-black p-8 shadow-subtle md:p-10">
+                  <span
+                    aria-hidden="true"
+                    class="pointer-events-none absolute -right-3 top-2 font-mono text-[7rem] font-light leading-none text-white/[0.05]"
+                    >01</span
+                  >
+                  <span
+                    class="relative flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-black text-asterix-text"
+                    ><svg
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true">
+                      <circle
+                        cx="11"
+                        cy="11"
+                        r="7" />
+                      <path d="M21 21l-4.3-4.3" /></svg
+                  ></span>
+                  <p
+                    class="relative mt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-asterix-faint">
+                    Stage 01 &mdash; Identify
+                  </p>
+                  <h3
+                    class="relative mt-3 text-2xl tracking-[-0.02em] md:text-3xl">
+                    Find the right people to build around.
+                  </h3>
+                  <p
+                    class="relative mt-4 max-w-xl text-sm leading-7 text-asterix-muted md:text-base">
+                    We identify creators and industry figures with the
+                    expertise, personality and potential to build a meaningful
+                    audience-led business.
+                  </p>
+                  <div class="relative mt-6 flex flex-wrap gap-2">
+                    <span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Talent</span
+                    ><span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Market Potential</span
+                    ><span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Audience Fit</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div
+                class="model-panel"
+                data-i="1">
+                <div
+                  class="relative h-full overflow-hidden rounded-2xl border border-white/10 bg-black p-8 shadow-subtle md:p-10">
+                  <span
+                    aria-hidden="true"
+                    class="pointer-events-none absolute -right-3 top-2 font-mono text-[7rem] font-light leading-none text-white/[0.05]"
+                    >02</span
+                  >
+                  <span
+                    class="relative flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-black text-asterix-text"
+                    ><svg
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true">
+                      <path d="M12 3l9 5-9 5-9-5 9-5z" />
+                      <path d="M3 12l9 5 9-5" /></svg
+                  ></span>
+                  <p
+                    class="relative mt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-asterix-faint">
+                    Stage 02 &mdash; Build
+                  </p>
+                  <h3
+                    class="relative mt-3 text-2xl tracking-[-0.02em] md:text-3xl">
+                    Turn potential into a real brand.
+                  </h3>
+                  <p
+                    class="relative mt-4 max-w-xl text-sm leading-7 text-asterix-muted md:text-base">
+                    We develop the brand identity, positioning, content
+                    direction and digital assets required to establish a strong
+                    market presence.
+                  </p>
+                  <div class="relative mt-6 flex flex-wrap gap-2">
+                    <span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Branding</span
+                    ><span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Content</span
+                    ><span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Channels</span
+                    ><span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Infrastructure</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div
+                class="model-panel"
+                data-i="2">
+                <div
+                  class="relative h-full overflow-hidden rounded-2xl border border-white/10 bg-black p-8 shadow-subtle md:p-10">
+                  <span
+                    aria-hidden="true"
+                    class="pointer-events-none absolute -right-3 top-2 font-mono text-[7rem] font-light leading-none text-white/[0.05]"
+                    >03</span
+                  >
+                  <span
+                    class="relative flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-black text-asterix-text"
+                    ><svg
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true">
+                      <path d="M4 6h16M4 12h16M4 18h16" />
+                      <circle
+                        cx="9"
+                        cy="6"
+                        r="2"
+                        fill="#0A0A0A" />
+                      <circle
+                        cx="15"
+                        cy="12"
+                        r="2"
+                        fill="#0A0A0A" />
+                      <circle
+                        cx="8"
+                        cy="18"
+                        r="2"
+                        fill="#0A0A0A" /></svg
+                  ></span>
+                  <p
+                    class="relative mt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-asterix-faint">
+                    Stage 03 &mdash; Operate
+                  </p>
+                  <h3
+                    class="relative mt-3 text-2xl tracking-[-0.02em] md:text-3xl">
+                    Run the engine behind the brand.
+                  </h3>
+                  <p
+                    class="relative mt-4 max-w-xl text-sm leading-7 text-asterix-muted md:text-base">
+                    Asterix provides the teams, technology and operating systems
+                    behind content production, lead management, sales, customer
+                    experience and reporting.
+                  </p>
+                  <div class="relative mt-6 flex flex-wrap gap-2">
+                    <span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Teams</span
+                    ><span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >CRM</span
+                    ><span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Sales</span
+                    ><span
+                      class="rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-muted"
+                      >Automation</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div
+                class="model-panel"
+                data-i="3">
+                <div
+                  class="relative h-full overflow-hidden rounded-2xl border border-white/10 bg-black p-8 shadow-premium md:p-10">
+                  <span
+                    aria-hidden="true"
+                    class="pointer-events-none absolute -right-3 top-2 font-mono text-[7rem] font-light leading-none text-white/[0.06]"
+                    >04</span
+                  >
+                  <span
+                    class="relative flex h-12 w-12 items-center justify-center rounded-xl border border-white/20 bg-white text-black"
+                    ><svg
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      aria-hidden="true">
+                      <polyline points="3 17 9 11 13 15 21 7" />
+                      <polyline points="15 7 21 7 21 13" /></svg
+                  ></span>
+                  <p
+                    class="relative mt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-asterix-faint">
+                    Stage 04 &mdash; Scale
+                  </p>
+                  <h3
+                    class="relative mt-3 text-2xl tracking-[-0.02em] md:text-3xl">
+                    Compound growth over the long term.
+                  </h3>
+                  <p
+                    class="relative mt-4 max-w-xl text-sm leading-7 text-asterix-muted md:text-base">
+                    We strengthen the brand through data, brokerage
+                    relationships, commercial opportunities, new revenue systems
+                    and continuous performance optimisation.
+                  </p>
+                  <div class="relative mt-6 flex flex-wrap gap-2">
+                    <span
+                      class="rounded-full border border-white/15 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-text"
+                      >Growth</span
+                    ><span
+                      class="rounded-full border border-white/15 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-text"
+                      >Brokerage</span
+                    ><span
+                      class="rounded-full border border-white/15 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-text"
+                      >Monetisation</span
+                    ><span
+                      class="rounded-full border border-white/15 bg-black px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-asterix-text"
+                      >Expansion</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <script>
+            (function () {
+              var steps = Array.prototype.slice.call(
+                document.querySelectorAll("#model-steps .model-step"),
+              );
+              var panels = Array.prototype.slice.call(
+                document.querySelectorAll("#model .model-panel"),
+              );
+              if (!steps.length) return;
+              var reduce =
+                window.matchMedia &&
+                window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+              var cur = 0;
+              function show(i) {
+                cur = i;
+                steps.forEach(function (s, n) {
+                  s.setAttribute("aria-selected", n === i ? "true" : "false");
+                });
+                panels.forEach(function (p, n) {
+                  p.classList.toggle("is-on", n === i);
+                });
+                if (!reduce) {
+                  var f = steps[i].querySelector(".fill");
+                  f.style.animation = "none";
+                  void f.offsetWidth;
+                  f.style.animation = "";
+                }
+              }
+              steps.forEach(function (s, i) {
+                s.addEventListener("click", function () {
+                  show(i);
+                });
+                s.addEventListener("mouseenter", function () {
+                  show(i);
+                });
+                if (!reduce) {
+                  var f = s.querySelector(".fill");
+                  f.addEventListener("animationend", function () {
+                    if (i === cur) show((cur + 1) % steps.length);
+                  });
+                }
+              });
+              show(0);
+            })();
+          </script>
+          <p
+            class="mt-10 max-w-2xl text-sm leading-7 text-asterix-muted md:text-base">
+            We do not simply advise brands from the outside. We build alongside
+            them and remain commercially aligned with their long-term growth.
+          </p>
+          <a
+            href="how-we-build.html"
+            class="mt-7 inline-flex min-h-11 items-center rounded-full border border-white/10 px-5 text-sm font-medium text-asterix-muted transition hover:border-white/20 hover:text-asterix-text"
+            >Explore How We Build &rarr;</a
+          >
+        </div>
+      </section>
+
+      <!-- WHY ASTERIX -->
+      <section
+        id="why-asterix"
+        class="scroll-mt-24 border-t border-white/5 py-20 md:py-28">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <div
+            class="grid gap-8 border-t border-white/10 pt-10 lg:grid-cols-[0.35fr_1fr]">
+            <p class="eyebrow font-mono text-xs uppercase tracking-[0.2em]">
+              Why Asterix
+            </p>
+            <div>
+              <h2 class="text-3xl tracking-[-0.04em] leading-[1] md:text-5xl">
+                Built Differently. Aligned for the Long Term.
+              </h2>
+              <p
+                class="mt-5 max-w-xl text-sm leading-7 text-asterix-muted md:text-base">
+                Asterix does not operate as a temporary service provider. We
+                build alongside our portfolio brands, provide the infrastructure
+                behind their growth and remain commercially aligned with their
+                long-term performance.
+              </p>
+            </div>
+          </div>
+          <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <article
+              class="rounded-2xl border border-white/10 bg-black transition duration-200 hover:border-white/20 hover:bg-black p-6 shadow-subtle">
+              <span
+                class="mb-5 flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-black text-asterix-text"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true">
+                  <path d="M3 21v-4l11-11 4 4L7 21z" />
+                  <path d="M14 6l4 4" /></svg
+              ></span>
+              <h3 class="text-xl tracking-[-0.02em]">
+                We Build, Not Just Advise
+              </h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                We turn strategy into execution by developing the brand, content
+                systems, digital infrastructure, sales operations and commercial
+                model.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black transition duration-200 hover:border-white/20 hover:bg-black p-6 shadow-subtle">
+              <span
+                class="mb-5 flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-black text-asterix-text"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true">
+                  <path d="M4 7h10l-3-3M20 17H10l3 3" /></svg
+              ></span>
+              <h3 class="text-xl tracking-[-0.02em]">We Share the Outcome</h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                Our model is structured around long-term economic participation,
+                keeping Asterix and each portfolio brand focused on sustainable
+                commercial growth.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black transition duration-200 hover:border-white/20 hover:bg-black p-6 shadow-subtle">
+              <span
+                class="mb-5 flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-black text-asterix-text"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true">
+                  <ellipse
+                    cx="12"
+                    cy="5"
+                    rx="8"
+                    ry="3" />
+                  <path
+                    d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" /></svg
+              ></span>
+              <h3 class="text-xl tracking-[-0.02em]">
+                We Own the Infrastructure
+              </h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                Asterix owns and manages the core digital assets and operating
+                infrastructure used to build and operate its portfolio brands.
+              </p>
+            </article>
+            <article
+              class="rounded-2xl border border-white/10 bg-black transition duration-200 hover:border-white/20 hover:bg-black p-6 shadow-subtle">
+              <span
+                class="mb-5 flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-black text-asterix-text"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true">
+                  <circle
+                    cx="7"
+                    cy="12"
+                    r="3" />
+                  <circle
+                    cx="17"
+                    cy="12"
+                    r="3" />
+                  <path d="M10 12h4" /></svg
+              ></span>
+              <h3 class="text-xl tracking-[-0.02em]">We Operate End to End</h3>
+              <p class="mt-3 text-sm leading-7 text-asterix-muted">
+                Strategy, content, audience development, sales, technology and
+                brokerage relationships are managed as one connected operating
+                system.
+              </p>
+            </article>
+          </div>
+          <p
+            class="mt-8 max-w-2xl text-sm leading-7 text-asterix-muted md:text-base">
+            Traditional agencies deliver campaigns. Asterix builds the business
+            infrastructure that allows creator-led brands to grow, operate and
+            endure.
+          </p>
+        </div>
+      </section>
+
+      <!-- BROKER TEASER -->
+      <section class="py-20 md:py-28">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <span
+            class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-black px-3 py-1 font-mono text-xs uppercase tracking-[0.18em] text-asterix-muted"
+            ><img
+              src="assets/logomark.svg"
+              alt=""
+              class="h-3 w-auto" />Broker Partnerships</span
+          >
+          <h2
+            class="mt-6 max-w-3xl text-3xl tracking-[-0.04em] leading-[1] md:text-5xl">
+            One Operating Partner. A Network of Creator-Led Trading Brands.
+          </h2>
+          <p
+            class="mt-5 max-w-2xl text-sm leading-7 text-asterix-muted md:text-base">
+            Asterix provides brokers with centralised access to a managed
+            portfolio of creator-led trading brands, supported by shared
+            audience acquisition, content, sales, CRM and operational
+            infrastructure.
+          </p>
+          <div
+            class="mt-12 grid gap-5 lg:grid-cols-[1.1fr_0.9fr] lg:items-stretch">
+            <!-- left: connection diagram -->
+            <div class="gborder rounded-2xl p-px shadow-premium">
+              <div
+                class="flex h-full flex-col overflow-hidden rounded-2xl bg-black">
+                <div
+                  class="viz linegrid flex flex-1 items-center justify-center p-6"
+                  style="min-height: 320px">
+                  <svg
+                    viewBox="0 0 540 300"
+                    class="h-full w-full"
+                    preserveAspectRatio="xMidYMid meet"
+                    aria-hidden="true">
+                    <defs>
+                      <linearGradient
+                        id="bkL"
+                        x1="0"
+                        y1="0"
+                        x2="1"
+                        y2="0">
+                        <stop
+                          offset="0"
+                          stop-color="rgba(255,255,255,0.5)" />
+                        <stop
+                          offset="1"
+                          stop-color="rgba(255,255,255,0.14)" />
+                      </linearGradient>
+                    </defs>
+                    <!-- broker -> core -->
+                    <line
+                      x1="150"
+                      y1="150"
+                      x2="226"
+                      y2="150"
+                      stroke="url(#bkL)"
+                      stroke-width="1.5" />
+                    <!-- core -> brands -->
+                    <g
+                      stroke="rgba(255,255,255,0.14)"
+                      fill="none">
+                      <line
+                        x1="294"
+                        y1="150"
+                        x2="360"
+                        y2="41" />
+                      <line
+                        x1="294"
+                        y1="150"
+                        x2="360"
+                        y2="89" />
+                      <line
+                        x1="294"
+                        y1="150"
+                        x2="360"
+                        y2="137" />
+                      <line
+                        x1="294"
+                        y1="150"
+                        x2="360"
+                        y2="185" />
+                      <line
+                        x1="294"
+                        y1="150"
+                        x2="360"
+                        y2="233" />
+                    </g>
+                    <!-- broker node -->
+                    <rect
+                      x="40"
+                      y="132"
+                      width="110"
+                      height="36"
+                      rx="8"
+                      fill="#0A0A0A"
+                      stroke="rgba(255,255,255,0.45)" />
+                    <text
+                      x="95"
+                      y="154"
+                      text-anchor="middle"
+                      font-family="Geist Mono,monospace"
+                      font-size="11"
+                      letter-spacing="2"
+                      fill="#fff">
+                      BROKER
+                    </text>
+                    <!-- asterix core -->
+                    <circle
+                      cx="260"
+                      cy="150"
+                      r="48"
+                      fill="rgba(255,255,255,0.08)" />
+                    <circle
+                      cx="260"
+                      cy="150"
+                      r="34"
+                      fill="#000000"
+                      stroke="rgba(255,255,255,0.6)"
+                      stroke-width="1.5" />
+                    <image
+                      href="assets/logomark.svg"
+                      x="247"
+                      y="133"
+                      width="26"
+                      height="34" />
+                    <!-- brand chips -->
+                    <g
+                      font-family="Geist Mono,monospace"
+                      font-size="10"
+                      fill="rgba(255,255,255,0.75)">
+                      <g>
+                        <rect
+                          x="360"
+                          y="24"
+                          width="150"
+                          height="34"
+                          rx="7"
+                          fill="#0A0A0A"
+                          stroke="rgba(255,255,255,0.28)" />
+                        <text
+                          x="376"
+                          y="45">
+                          Full Swing Formula
+                        </text>
+                      </g>
+                      <g>
+                        <rect
+                          x="360"
+                          y="72"
+                          width="150"
+                          height="34"
+                          rx="7"
+                          fill="#0A0A0A"
+                          stroke="rgba(255,255,255,0.28)" />
+                        <text
+                          x="376"
+                          y="93">
+                          Golden Boy FX
+                        </text>
+                      </g>
+                      <g>
+                        <rect
+                          x="360"
+                          y="120"
+                          width="150"
+                          height="34"
+                          rx="7"
+                          fill="#0A0A0A"
+                          stroke="rgba(255,255,255,0.28)" />
+                        <text
+                          x="376"
+                          y="141">
+                          ShroFX
+                        </text>
+                      </g>
+                      <g>
+                        <rect
+                          x="360"
+                          y="168"
+                          width="150"
+                          height="34"
+                          rx="7"
+                          fill="#0A0A0A"
+                          stroke="rgba(255,255,255,0.28)" />
+                        <text
+                          x="376"
+                          y="189">
+                          Golden Bimm
+                        </text>
+                      </g>
+                      <g>
+                        <rect
+                          x="360"
+                          y="216"
+                          width="150"
+                          height="34"
+                          rx="7"
+                          fill="#0A0A0A"
+                          stroke="rgba(255,255,255,0.14)" />
+                        <text
+                          x="376"
+                          y="237"
+                          fill="rgba(255,255,255,0.5)">
+                          + 4 more brands
+                        </text>
+                      </g>
+                    </g>
+                  </svg>
+                </div>
+                <div class="border-t border-white/10 p-6">
+                  <p
+                    class="font-mono text-xs uppercase tracking-[0.2em] text-asterix-faint">
+                    One Relationship &middot; Many Brands
+                  </p>
+                  <p class="mt-2 text-sm leading-7 text-asterix-muted">
+                    Brokers connect once to Asterix and reach the full portfolio
+                    of creator-led trading brands through one coordinated
+                    commercial and operational structure.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- right: benefits list -->
+            <div
+              class="divide-y divide-white/10 overflow-hidden rounded-2xl border border-white/10 bg-black">
+              <div class="flex gap-4 p-6 transition hover:bg-black">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-black text-asterix-text"
+                  ><svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    aria-hidden="true">
+                    <path d="M9 12a3 3 0 0 1 0-4l2-2a3 3 0 0 1 4 4l-1 1" />
+                    <path
+                      d="M15 12a3 3 0 0 1 0 4l-2 2a3 3 0 0 1-4-4l1-1" /></svg
+                ></span>
+                <div>
+                  <h3 class="text-base font-medium tracking-[-0.01em]">
+                    Multiple Brands, One Relationship
+                  </h3>
+                  <p class="mt-1.5 text-sm leading-7 text-asterix-muted">
+                    Brokers can work with a growing portfolio through one
+                    coordinated commercial and operational structure.
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-4 p-6 transition hover:bg-black">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-black text-asterix-text"
+                  ><svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    aria-hidden="true">
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="3" />
+                    <path d="M12 9V5M12 15v4M9 12H5M15 12h4" />
+                    <circle
+                      cx="12"
+                      cy="4"
+                      r="1.4"
+                      fill="currentColor" />
+                    <circle
+                      cx="12"
+                      cy="20"
+                      r="1.4"
+                      fill="currentColor" />
+                    <circle
+                      cx="4"
+                      cy="12"
+                      r="1.4"
+                      fill="currentColor" />
+                    <circle
+                      cx="20"
+                      cy="12"
+                      r="1.4"
+                      fill="currentColor" /></svg
+                ></span>
+                <div>
+                  <h3 class="text-base font-medium tracking-[-0.01em]">
+                    Centralised Operations
+                  </h3>
+                  <p class="mt-1.5 text-sm leading-7 text-asterix-muted">
+                    Marketing direction, sales workflows, reporting, partner
+                    coordination and brand governance are managed centrally by
+                    Asterix.
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-4 p-6 transition hover:bg-black">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-black text-asterix-text"
+                  ><svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    aria-hidden="true">
+                    <path d="M4 14v6h6M20 10V4h-6" />
+                    <path d="M20 4l-7 7M4 20l7-7" /></svg
+                ></span>
+                <div>
+                  <h3 class="text-base font-medium tracking-[-0.01em]">
+                    Scalable Distribution
+                  </h3>
+                  <p class="mt-1.5 text-sm leading-7 text-asterix-muted">
+                    New creators, brands and regional audiences can be
+                    integrated into the existing Asterix infrastructure.
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-4 p-6 transition hover:bg-black">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-black text-asterix-text"
+                  ><svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    aria-hidden="true">
+                    <path d="M3 12h4l3 7 4-14 3 7h4" /></svg
+                ></span>
+                <div>
+                  <h3 class="text-base font-medium tracking-[-0.01em]">
+                    Direct Market Feedback
+                  </h3>
+                  <p class="mt-1.5 text-sm leading-7 text-asterix-muted">
+                    Our teams provide practical feedback based on creator
+                    activity, sales operations, onboarding performance and
+                    community behaviour.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-8">
+            <a
+              href="broker-partnerships.html"
+              class="inline-flex min-h-11 items-center rounded-full border border-white/10 px-5 text-sm font-medium text-asterix-muted transition hover:border-white/20 hover:text-asterix-text"
+              >Explore Broker Partnerships &rarr;</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SHORT BLOCK -->
+      <section class="border-t border-white/5 py-20 md:py-28">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <div class="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
+            <div>
+              <p class="eyebrow font-mono text-xs uppercase tracking-[0.2em]">
+                About
+              </p>
+              <h2
+                class="mt-5 text-3xl tracking-[-0.04em] leading-[1] md:text-5xl">
+                We Build the People, Brands and Systems Behind What Comes Next.
+              </h2>
+            </div>
+            <div>
+              <p
+                class="max-w-xl text-sm leading-7 text-asterix-muted md:text-base">
+                Asterix is a marketing management and brand-building company
+                focused on developing creator-led businesses across APAC. We
+                identify individuals with the potential to lead, then provide
+                the strategy, infrastructure and commercial support required to
+                turn that potential into a structured brand.
+              </p>
+              <a
+                href="about.html"
+                class="mt-7 inline-flex min-h-11 items-center rounded-full border border-white/10 px-5 text-sm font-medium text-asterix-muted transition hover:text-asterix-text"
+                >About Asterix &rarr;</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="border-t border-white/5 py-20 md:py-28">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <div class="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
+            <!-- left rail -->
+            <div class="lg:sticky lg:top-28 lg:self-start">
+              <p class="eyebrow font-mono text-xs uppercase tracking-[0.2em]">
+                FAQ
+              </p>
+              <h2
+                class="mt-5 text-3xl tracking-[-0.04em] leading-[1] md:text-5xl">
+                Frequently Asked Questions
+              </h2>
+              <p class="mt-6 max-w-sm text-sm leading-7 text-asterix-muted">
+                How Asterix builds, operates and partners across the portfolio.
+                Can&rsquo;t find your answer?
+              </p>
+              <a
+                href="contact.html"
+                class="mt-7 inline-flex min-h-11 items-center rounded-full border border-white/10 px-5 text-sm font-medium text-asterix-muted transition hover:border-white/20 hover:text-asterix-text"
+                >Ask the team &rarr;</a
+              >
+            </div>
+
+            <!-- accordion -->
+            <div class="space-y-3">
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>What is Asterix?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Asterix is a marketing management, brand-building and
+                  portfolio operating company that develops creator-led
+                  businesses across APAC.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>Is Asterix a marketing agency?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Not in the traditional sense. Asterix builds alongside its
+                  portfolio brands and remains involved across strategy,
+                  content, operations, technology, sales and commercial
+                  development.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>Is Asterix an IB management company?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Asterix centrally manages the brokerage and Master IB
+                  infrastructure supporting selected trading-related portfolio
+                  brands. However, our role extends beyond IB management into
+                  brand development, content, sales, technology, digital assets
+                  and long-term portfolio operations.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>What is an Asterix Portfolio Brand?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  An Asterix Portfolio Brand is a creator-led business developed
+                  and operated through Asterix&rsquo;s integrated brand-building
+                  and operating system.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>Does Asterix own its portfolio brands?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Asterix holds contractual economic interests and owns or
+                  controls core operating assets across its portfolio. The exact
+                  structure may differ between brands and agreements.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>What does Asterix provide?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Our involvement may include brand positioning, content
+                  production, audience development, digital assets, CRM systems,
+                  sales operations, AI automation, brokerage infrastructure,
+                  reporting and commercial relationships.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>What does Asterix provide to brokers?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Asterix provides brokers with centralised access to multiple
+                  creator-led trading brands through a coordinated portfolio,
+                  sales, CRM, operational and Master IB infrastructure.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>Does Asterix work with external clients?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Our primary focus is building and operating brands within the
+                  Asterix Portfolio. Selected strategic engagements may be
+                  considered when they align with our long-term direction.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>Where does Asterix operate?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Asterix develops brands and commercial opportunities across
+                  APAC, supported by strategic direction from Dubai and
+                  operational capabilities in Malaysia.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span
+                    >What is Asterix&rsquo;s relationship with Versus
+                    Trade?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Versus Trade is the preferred brokerage platform supporting
+                  selected brands within the Asterix Portfolio.
+                </p>
+              </details>
+              <details
+                class="group rounded-xl border border-white/10 bg-black px-5 transition duration-200 hover:border-white/20 open:border-white/20 open:bg-black">
+                <summary
+                  class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-base font-medium">
+                  <span>How can I work with Asterix?</span
+                  ><span
+                    class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15 text-sm text-asterix-muted transition group-open:rotate-45 group-open:border-white group-open:bg-white group-open:text-black"
+                    >&#43;</span
+                  >
+                </summary>
+                <p
+                  class="-mt-1 max-w-2xl pb-5 text-sm leading-7 text-asterix-muted">
+                  Creators can submit their profile for portfolio consideration.
+                  Brokers, technology companies and other commercial
+                  organisations can contact our team through the partnership
+                  enquiry form.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT CTA BAND -->
+      <section class="border-t border-white/5 py-20 md:py-28">
+        <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+          <div class="gborder rounded-2xl p-px shadow-premium">
+            <div
+              class="relative overflow-hidden rounded-2xl bg-black p-8 md:p-14">
+              <div
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 -z-10 bg-black"></div>
+              <p
+                class="font-mono text-xs uppercase tracking-[0.2em] text-asterix-faint">
+                Build With Asterix
+              </p>
+              <h2
+                class="mt-5 max-w-3xl text-3xl tracking-[-0.04em] leading-[1] md:text-5xl">
+                Ready to Build What Comes Next?
+              </h2>
+              <p
+                class="mt-5 max-w-xl text-sm leading-7 text-asterix-muted md:text-base">
+                Whether you have the potential to lead a creator-led brand or
+                represent a company interested in commercial collaboration,
+                start a conversation with Asterix.
+              </p>
+              <a
+                href="contact.html"
+                class="mt-8 inline-flex min-h-11 items-center btn-light rounded-full px-5 text-sm font-medium transition"
+                >Build With Asterix &rarr;</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/5 bg-black py-16">
+      <div class="mx-auto w-full max-w-[1180px] px-5 md:px-8">
+        <div class="grid gap-10 lg:grid-cols-[1.6fr_0.9fr_0.9fr_0.9fr_0.9fr]">
+          <div>
+            <a
+              href="index.html"
+              class="flex items-center gap-2"
+              aria-label="Asterix home"
+              ><img
+                src="assets/primary.svg"
+                alt="Asterix"
+                class="h-9 w-auto"
+            /></a>
+            <p class="mt-5 max-w-xs text-sm leading-7 text-asterix-muted">
+              Asterix builds and operates a portfolio of creator-led brands
+              across APAC through strategy, content, technology, sales
+              infrastructure and commercial development.
+            </p>
+          </div>
+          <div>
+            <p
+              class="font-mono text-xs uppercase tracking-[0.2em] text-asterix-faint">
+              Company
+            </p>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li>
+                <a
+                  href="about.html"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >About Asterix</a
+                >
+              </li>
+              <li>
+                <a
+                  href="how-we-build.html"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >The Asterix Model</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index.html#why-asterix"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Why Asterix</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p
+              class="font-mono text-xs uppercase tracking-[0.2em] text-asterix-faint">
+              Portfolio
+            </p>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li>
+                <a
+                  href="index.html#portfolio"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Portfolio Brands</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Build With Asterix</a
+                >
+              </li>
+              <li>
+                <a
+                  href="broker-partnerships.html"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Broker Partnerships</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p
+              class="font-mono text-xs uppercase tracking-[0.2em] text-asterix-faint">
+              Capabilities
+            </p>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li>
+                <a
+                  href="index.html#what-we-build"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Brand Development</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index.html#what-we-build"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Content and Audience</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index.html#what-we-build"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Sales and Technology</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index.html#what-we-build"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Commercial Growth</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p
+              class="font-mono text-xs uppercase tracking-[0.2em] text-asterix-faint">
+              Legal
+            </p>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li>
+                <a
+                  href="#"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Terms of Use</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Cookie Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-asterix-muted transition hover:text-asterix-text"
+                  >Risk Disclaimer</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="mt-12 space-y-4 border-t border-white/5 pt-8 text-xs leading-6 text-asterix-faint">
+          <p>
+            Asterix is operated by ZFC Management FZCO, Licence No. 55472, a
+            company registered in the United Arab Emirates under the Dubai
+            Integrated Economic Zones Authority.
+          </p>
+          <p>
+            Brokerage relationships and introducing-broker activities are
+            contracted and managed through ZFC Management FZCO. Asterix does not
+            provide brokerage, investment advisory or financial advisory
+            services.
+          </p>
+          <p>&copy; 2026 ZFC Management FZCO. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var nav = document.getElementById("nav");
+        if (nav) {
+          var onScroll = function () {
+            nav.classList.toggle("nav-scrolled", window.scrollY > 8);
+          };
+          onScroll();
+          window.addEventListener("scroll", onScroll, { passive: true });
+        }
+      })();
+    </script>
+
+    <script>
+      (function () {
+        var btn = document.getElementById("menu-btn");
+        var menu = document.getElementById("mobile-menu");
+        if (btn && menu) {
+          btn.addEventListener("click", function () {
+            var open = menu.classList.toggle("hidden") === false;
+            btn.setAttribute("aria-expanded", String(open));
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
